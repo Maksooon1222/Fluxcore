@@ -1,0 +1,17 @@
+.tools/
+Game/.godot/
+QA/*.png
+QA/*.json*
+QA/*.log
+Release/*.exe
+*.zip
+
+
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.p12
+QA/profile-*/
+QA/ui*-test-*/

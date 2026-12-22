@@ -1,0 +1,25 @@
+config_version=5
+[application]
+config/name="Flux Core"
+config/version="3.4"
+run/main_scene="res://workshop.tscn"
+config/features=PackedStringArray("4.5", "Forward Plus")
+boot_splash/bg_color=Color(0.063,0.051,0.051,1)
+boot_splash/show_image=false
+config/icon="res://core.svg"
+[display]
+window/size/viewport_width=1440
+window/size/viewport_height=810
+window/stretch/mode="canvas_items"
+window/stretch/aspect="keep"
+[rendering]
+renderer/rendering_method="forward_plus"
+anti_aliasing/quality/msaa_3d=2
+lights_and_shadows/positional_shadow/atlas_size=8192
+lights_and_shadows/positional_shadow/soft_shadow_filter_quality=4
+textures/default_filters/anisotropic_filtering_level=3
+anti_aliasing/quality/screen_space_aa=0
+anti_aliasing/quality/use_debanding=true
+environment/defaults/default_clear_color=Color(0.01,0.008,0.016,1)
+[physics]
+common/physics_ticks_per_second=60
